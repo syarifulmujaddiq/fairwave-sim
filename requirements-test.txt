@@ -1,0 +1,13 @@
+# Optional test dependencies (Design fix #10).
+# These are NOT required to run the protocol — only to exercise
+# the property-based test suite in:
+#   * comparative/test_properties.py
+#   * crypto/test_properties_vrf.py
+#   * distributed/test_properties_canonical.py
+#
+# Install with:
+#   python3 -m pip install -r requirements-test.txt
+#
+# When this dependency is missing, the property tests skip
+# gracefully and the example-based suite still runs.
+hypothesis>=6.0
