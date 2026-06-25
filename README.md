@@ -1,6 +1,6 @@
 # FairWave Simulation
 
-Reproducible simulation code for the FairWave DAG-BFT paper.
+Reproducible simulation code for the FairWave.
 
 ## Structure
 
@@ -32,7 +32,7 @@ fairwave-sim/
 pip install numpy matplotlib pytest
 ```
 
-## Reproduce Paper Results
+## Reproduce Results
 
 ```bash
 # Unit tests
